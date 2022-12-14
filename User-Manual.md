@@ -93,7 +93,7 @@ The Project Organisational Objective window displays the following,
    * Linked FRs
 Shows all Functional Requirement thsi Project Organisational Objective is linked to.  A link can be removed by deselecting it in the list.
 * Delete
-If there are no OIRs or Linked FRs at the start of the edit, a Delete button will be visible.  This this remove the Project Organisational Objective from the project (it cannot be retrieved).  It will not impact the parent Organsiational Objective.
+If there are no OIRs or Linked FRs at the start of the edit, a Delete button will be visible.  This this remove the Project Organisational Objective from the project (it cannot be retrieved).  It will not impact the parent Organisational Objective.
 
 When a parent Organisational Objective is deleted from the system, the impact on a Project Organisational Objective depends on whether there are any links to Function Requirements. If there are, then a note will be visible saying 'Organisationally deleted'.  If not, then the Project Organisational Objective will automatically be removed.  If a Project Organisational Objective  is marked as organisationly deleted and all its links to Functional Requirements are subsequently removed, it too will be deleted.
 
@@ -142,8 +142,8 @@ Click on the Assets button at the top of the screen and select Import Asset Info
 Select a file which contains a comma delimited list of Assets with associated Asset Information Requirements.  These will be imported into the project.  See Appendix 2 for details of the format of this file.
 
 ## Links and mouse gestures in project graph 
-Links and entities are normally shown in gray with the Information Requirments hidden.
-* Hovering over an entity with the mouse will give an option to show or hide the Information Requirements for that entity if it has any (Functional Requirments do not have Information Requirements) 
+Links and entities are normally shown in gray with the Information Requirements hidden.
+* Hovering over an entity with the mouse will give an option to show or hide the Information Requirements for that entity if it has any (Functional Requirements do not have Information Requirements) 
 * Clicking on any entity permits it to be edited
 * Double clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Double clicking again will revert to gray.  Double clicking another blue entity may update the highlighted entities as new links may be apparent.
 * Dragging from one entity to another in the next column to the right will create a link between the two entities.
@@ -162,7 +162,7 @@ The showcase version is loaded from a static website and is totally independent 
 6. There is only one functional outputs dictionary and one assets dictionary.
 7. There are no other import export capabilities.
 8. The project export files are not compatible between the full and showcase versions.
-9. The Project Organisational Objectives mirror the Organsiational Objectives of the full version.
+9. The Project Organisational Objectives mirror the Organisational Objectives of the full version.
 
 ## Appendix 1
 Format of imported Functional Information Requirements file.
