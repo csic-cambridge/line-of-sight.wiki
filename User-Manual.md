@@ -5,8 +5,10 @@ This user manual majors on the full version of Line of Sight.  The showcase vers
 All users must log into Line of Sight using one of the login providers set up by the system administrators.  Please select which login provider to use and follow the login instructions given. 
 
 ## Logged In State
-Once logged in each user has a set of permissions to allow certain functions to be executed and others to be excluded.  These permissions are set in the application by any user with 'super user' status.  A user with super user status has complete acccess to all functions.
-If a user does not have permission to perform a function, generally the button for that function will be disabled.  the email address of the logged in user is showntop left of the page together with a '*' if they are a super user.
+Once logged in each user has a set of permissions to allow certain functions to be executed and others to be excluded.  There are two types of user: Non-super User and Super User.  A super user has all permissions and can access the whole system.  A non-super user has to have permissions granted to perform any function.  These permissions are set in the application by any super user.  
+If a user does not have permission to perform a function, generally the button for that function will be disabled.  
+
+The email address of the logged in user is showntop left of the page together with a '*' if they are a super user.
 
 For the rest of the manual it is assumed the user has access to all functions.
 
@@ -25,8 +27,8 @@ Rename, copy and delete are self expanatory functions.
 A project can be created from scratch but needs some extra information other than a name
 1. A functional output dictionary must be selected - this is fixed for the life of the project
 2. An asset data dictionary must be selected - this is fixed for the life of the project
-3. Optionally, functional outputs from another project can be imported (only from projects using the same functional output dictionary chosen for the new project)
-4. Optionally, assets from another project can be imported (only from projects using the same asset dictionary chosen for the new project)
+3. Optionally, functional outputs from another project can be imported (only from projects using the same functional output dictionary chosen for the new project - only these are shown in selection list)
+4. Optionally, assets from another project can be imported (only from projects using the same asset dictionary chosen for the new project - only these are shown in selection list)
 If the same project is used to import both functional outputs and assets then the links between them will alos be imported.
 
 The current organisational objectives will automatically be added to the project as 'project organisational objectives'.
@@ -49,7 +51,7 @@ Organisational Objectives are managed at the organisational level.  Any changes 
 Clicking on 'Organisational Objectives' allows an Organisational Objective to be created.  Any unique title may be specified together with a single Organisational Information Requirement.
 
 #### Edit Organisational Objective
-Clicking on any existing Organisational Objective allows it to be modified.  Its title may be changed, a new Organisational Information Requirement to be added or existing ones removed.
+Clicking on any existing Organisational Objective allows it to be modified.  Its title may be changed, and a new Organisational Information Requirement may be added or existing ones removed.
 
 ### Delete Organisational Objective
 If an Organisational Objective is edited while it has no OIRs then a Delete button allows it to be deleted.  Note this will not necessarily delete a project organisational objective derived from it.
@@ -76,14 +78,11 @@ The project graph view is divided into the following four sections,
 * Functional Outputs
 * Assets
 
-CHANGE THIS ![image](https://user-images.githubusercontent.com/31726985/161179979-634f2534-fb66-4cc1-a541-b297d792674d.png)
-
 ## Functionality
 
 ### Edit Project Organisational Objectives
 In order to modify a Project Organisational Objective, click on the rectangle for it. A pop-up window opens up as shown below, 
 
-CHANGE THIS ![image](https://user-images.githubusercontent.com/31726985/161180527-77c7942b-2808-44ba-ae3a-984aa780c394.png)
 
 The Project Organisational Objective window displays the following, 
 * Title updates available
@@ -99,45 +98,59 @@ When a parent Organisational Objective is deleted from the system, the impact on
 
 #### Functional Requirements (FR)
 Functional Requirements may be added, edited or deleted.
+
 **Add Functional Requirement**
+
 Click on the Functional Requirements button at the top of the screen and select Add Functional Requirement.
 This will produce a pop-up window allow a mandatory title for the Functional Requirement to be specified and allow links to be created to any existing Functional Outputs.
 
-** Edit Functional Requirement 
+**Edit Functional Requirement**
+
 Clicking on an existing Functional Output will produce a pop-up window allow the title for the Functional Requirement to be modified, show existing links to Functional Outputs and allow further links to be created to any existing Functional Outputs.  It will also show any linked Project Organisational Objectives.
 
-** Delete Functional Requirement
+**Delete Functional Requirement**
+
 When first editing an existing Functional Requirement, if there are no links to it or from it then a Delete button is available to delete the Functional Requirement.
 
 #### Functional Outputs (FO)
 Functional Outputs may be added, edited, deleted or imported.
+
 **Add Functional Output**
+
 Click on the Functional Outputs button at the top of the screen and select Add Functional Output.
 This will produce a pop-up window allow a mandatory title to be selected from the Functional Outputs dictionary for the project.  The list will not include any alreay in use.  A new Functional Information Requirement may be added (a list of existing will be shown or a new one can be typed in).  Links to existing assets may also be created.
 
-** Edit Functional Output 
+**Edit Functional Output**
+
 Clicking on an existing functional output will produce a pop-up window showing the now fixed title of the Functional Output, a new Functional Information Requirement (FIR) may be added (a list of existing will be shown or a new one can be typed in). Existing FIRs may be removed.  Links to existing assets may also be created or removed.  Links from Functional Requirements are listed.
 
-** Delete Functional Outputs
+**Delete Functional Outputs**
+
 When first editing an existing Functional Output, if there are no links to it or from it or any FIRs then a Delete button is available to delete the Functional Ouput.
 
-** Import Functional Information Requirements
+**Import Functional Information Requirements**
+
 Click on the Functional Outputs button at the top of the screen and select Import Functional Information Requirements.
 Select a file which contains a comma delimited list of Functional Requirements with associated Functional Information Requirements.  These will be imported into the project.  See Appendix 1 for details of the format of this file.
 
 #### Assets 
 Assets may be added, edited, deleted or imported.
+
 **Add Asset**
+
 Click on the Assets button at the top of the screen and select Add Asset.
 This will produce a pop-up window allow a mandatory title to be selected from the Assets dictionary for the project.  The list will not include any alreay in use.  A new Asset Information Requirement may be added (a list of existing will be shown or a new one can be typed in).  
 
-** Edit Asset 
+**Edit Asset**
+
 Clicking on an existing functional output will produce a pop-up window showing the now fixed title of the Functional Output, a new Asset Information Requirement (AIR) may be added (a list of existing will be shown or a new one can be typed in). Existing AIRs may be removed.    Links from Functional Outputs are listed.
 
-** Delete Asset
+**Delete Asset**
+
 When first editing an existing Asset, if there are no links to it or any AIRs then a Delete button is available to delete the Asset.
 
-** Import Assets
+**Import Assets**
+
 Click on the Assets button at the top of the screen and select Import Asset Information Requirements.
 Select a file which contains a comma delimited list of Assets with associated Asset Information Requirements.  These will be imported into the project.  See Appendix 2 for details of the format of this file.
 
