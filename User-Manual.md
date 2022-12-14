@@ -6,7 +6,7 @@ All users must log into Line of Sight using one of the login providers set up by
 
 ## Logged In State
 Once logged in each user has a set of permissions to allow certain functions to be executed and others to be excluded.  These permissions are set in the application by any user with 'super user' status.  A user with super user status has complete acccess to all functions.
-If a user does not have permission to perform a function, generally the button for that function will be disabled.
+If a user does not have permission to perform a function, generally the button for that function will be disabled.  the email address of the logged in user is showntop left of the page together with a '*' if they are a super user.
 
 For the rest of the manual it is assumed the user has access to all functions.
 
