@@ -166,10 +166,10 @@ The showcase version is loaded from a static website and is totally independent 
 
 ## Appendix 1
 Format of imported Functional Information Requirements file.
-The file must be a 2 column csv file with no headings.
-The first column is must be the key of the Functional Output (this is the text before the hyphen in the title), the second column is the FIR for that functional Output.
+* The file must be a 2 column csv file with no headings.
+* The first column must be the key of the Functional Output (this is the text before the hyphen in the title), the second column is the FIR for that Functional Output.
 
 ## Appendix 2
 Format of imported Asset Information Requirements file.
-The file must be a 2 column csv file with no headings.
-The first column is must be the key of the Asset (this is the text before the hyphen in the title), the second column is the AIR for that Asset.
+* The file must be a 2 column csv file with no headings.
+* The first column must be the key of the Asset (this is the text before the hyphen in the title), the second column is the AIR for that Asset.
