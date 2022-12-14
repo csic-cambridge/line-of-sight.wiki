@@ -1,107 +1,175 @@
 # Line of Sight Software Application HOW TO Guide
+This user manual majors on the full version of Line of Sight.  The showcase version differences can be found at the end of the manual.
 
 ## User Login
-When user access line of sight url, the user is presented with a Login Screen as shown in Figure below, 
+All users must log into Line of Sight using one of the login providers set up by the system administrators.  Please select which login provider to use and follow the login instructions given. 
 
-![Figure - 1](https://user-images.githubusercontent.com/31726985/161172815-9ea31a3d-3494-45e0-881e-d0bdf196023c.png)
+## Logged In State
+Once logged in each user has a set of permissions to allow certain functions to be executed and others to be excluded.  These permissions are set in the application by any user with 'super user' status.  A user with super user status has complete acccess to all functions.
+If a user does not have permission to perform a function, generally the button for that function will be disabled.
 
-## Information Requirement Graphical User Interface
-Once logged in, user is presented with an intuitive graphical interface. The interface is divided into the following four sections, 
-* Organisation Objectives
+For the rest of the manual it is assumed the user has access to all functions.
+
+## Navigating the Application
+There are 3 high-level screens which are always accessible to a user plus the ability to logout.
+1. Projects - shows the projects dashboard
+2. Organisational Objectives - for managing Organisational Objectives
+3. Super User - for managing user and project permissions (available only to super users)
+
+### Projects Dashboard
+The projects dashboard is where projects are managed.  Projects may be created, copied, renamed, deleted, exported, imported or the graph viewed.  In addition, data dictionaries may be imported.
+It is not possible to create a project with the same name as another.
+All projects are potentially visible to, and modifiable by, all other users depending on permissions assigned.  Any updates by a user will normally be reflected to all other users in near real time.
+Rename, copy and delete are self expanatory functions.
+#### Add New Project
+A project can be created from scratch but needs some extra information other than a name
+1. A functional output dictionary must be selected - this is fixed for the life of the project
+2. An asset data dictionary must be selected - this is fixed for the life of the project
+3. Optionally, functional outputs from another project can be imported (only from projects using the same functional output dictionary chosen for the new project)
+4. Optionally, assets from another project can be imported (only from projects using the same asset dictionary chosen for the new project)
+If the same project is used to import both functional outputs and assets then the links between them will alos be imported.
+
+The current organisational objectives will automatically be added to the project as 'project organisational objectives'.
+
+#### Export Project
+A project may be exported for backup or so it can be imported at a later date to either the same system or another system altogether.  The file produced is not recommended to be editted though it is a text file.  It's extension is .los.
+
+#### Import 
+**Import Project File**
+A .los file exported from any system may be imported and given any unique name. Importing into a different system will cause the original Project Organisational Objectives to be replaced by the Organisational Objectives of the importing system.
+
+**Import Functional Output Dictionary and Asset Dictionary**
+Allows the import and naming of new data dictionaries.
+
+
+### Organisational Objectives
+Organisational Objectives are managed at the organisational level.  Any changes are available to individual projects unless the objective has been removed from the project.
+
+#### Add Organisational Objective
+Clicking on 'Organisational Objectives' allows an Organisational Objective to be created.  Any unique title may be specified together with a single Organisational Information Requirement.
+
+#### Edit Organisational Objective
+Clicking on any existing Organisational Objective allows it to be modified.  Its title may be changed, a new Organisational Information Requirement to be added or existing ones removed.
+
+### Delete Organisational Objective
+If an Organisational Objective is edited while it has no OIRs then a Delete button allows it to be deleted.  Note this will not necessarily delete a project organisational objective derived from it.
+
+### Super User Dashboard
+The Super User Dashboard allows permissions and super user status to be modified for any user.  First, select a user.  If that user is a super user they already have all the permissions to perform any function in the application.  All that can be done is to remove their super user status.
+
+If the user is not a super user there are many options
+1. Make them a super user
+2. Grant or deny user based permissions
+3. Grant or deny project based permissions for that user.
+
+The permission names are self explanatory.  Some functions may require multiple permissions e.g. in order to view a project graph a user needs the user permission to 'View projects dashboard' and then the project permission, for that project, to 'View project graph'.
+
+Please note that all new users have no permissions at all and will always need a super user to grant them the access that is required.
+
+Once a permission is changed the update is done in near real time and the user will see the change immediately (unless a modal dialog box is open) if it affects their current page view.
+  
+
+## Project Graph View Graphical User Interface
+The project graph view is divided into the following four sections, 
+* Project Organisational Objectives
 * Functional Requirements
-* Functional Output
+* Functional Outputs
 * Assets
 
-![image](https://user-images.githubusercontent.com/31726985/161179979-634f2534-fb66-4cc1-a541-b297d792674d.png)
-
-The top panel of the User interface shows four buttons for each section in the graph and a Reload and Logout button on the right of the panel as shown in figure below, 
-
-![image](https://user-images.githubusercontent.com/31726985/161180271-e74f9224-9c01-49ab-b44f-c441a1986303.png)
+CHANGE THIS ![image](https://user-images.githubusercontent.com/31726985/161179979-634f2534-fb66-4cc1-a541-b297d792674d.png)
 
 ## Functionality
 
-### Add / Edit Organisation Objectives
-In order to add a new organisational objective or edit an existing one, select **Organisational Objectives** button. A pop-up window opens up as shown below, 
+### Edit Project Organisational Objectives
+In order to modify a Project Organisational Objective, click on the rectangle for it. A pop-up window opens up as shown below, 
 
-![image](https://user-images.githubusercontent.com/31726985/161180527-77c7942b-2808-44ba-ae3a-984aa780c394.png)
+CHANGE THIS ![image](https://user-images.githubusercontent.com/31726985/161180527-77c7942b-2808-44ba-ae3a-984aa780c394.png)
 
-The Organisational Objective window displays the following, 
-* Title Text Field
-   * This is a mandatory field and user will not be able to add / edit an objective without inserting a value into it. 
+The Project Organisational Objective window displays the following, 
+* Title updates available
+   * This field is only visible if the parent Organisational Objective has had its title changed.  This allows the project to either accept the update(s) or keep the original title. Once accepted, all earlier changes will no longer be available.
 * Organisational Information Requirement (OIR)
-   * New OIR Text Field
-      * User can insert any descriptive text relating to the OIR
-   * Linked OIR
-      * This lists all the OIRs that are linked to an existing Organisational Objective.
-      * Each linked OIR has a corresponding **checked** box, unchecking the box will remove that OIR from the selected Organisational Objective
-      * This will be empty if creating a new Organisational Objective.
-* Functional Requirements (FR)
-   * Linked FRs 
-      * List all the FRs, the Organisational Objective is linked to.
-   * Drop-down Panel   
-      * To link more FRs to the Organisational Objective.
-      * This panel only contains FRs that are already existing in the system.
-      * If an Objective needs to tbe linked to a new FR, then **Functional Requirements** section needs to be referred to create a new FR. 
-      * The FR in the list show the link between the selected Organisational Objective and the FR on the Graph page
-      * Each linked FR has a corresponding **checked** box, unchecking the box will remove that link between the Organisational Objective and the FR
+   * Lists all the OIRs associated with the Organisational Objective.  They may be selected or deselected so that only the ones required for this project are shown.
+   * Linked FRs
+Shows all Functional Requirement thsi Project Organisational Objective is linked to.  A link can be removed by deselecting it in the list.
+* Delete
+If there are no OIRs or Linked FRs at the start of the edit, a Delete button will be visible.  This this remove the Project Organisational Objective from the project (it cannot be retrieved).  It will not impact the parent Organsiational Objective.
 
-### Add / Edit Functional Requirements (FR)
-In order to add / edit an FR, select **Functonal Requirments** button, a new window pops up as shown in the image,
+When a parent Organisational Objective is deleted from the system, the impact on a Project Organisational Objective depends on whether there are any links to Function Requirements. If there are, then a note will be visible saying 'Organisationally deleted'.  If not, then the Project Organisational Objective will automatically be removed.  If a Project Organisational Objective  is marked as organisationly deleted and all its links to Functional Requirements are subsequently removed, it too will be deleted.
 
-![image](https://user-images.githubusercontent.com/31726985/161182014-c0e23628-1dc4-4071-81ca-c9dc0151ca45.png)
+#### Functional Requirements (FR)
+Functional Requirements may be added, edited or deleted.
+**Add Functional Requirement**
+Click on the Functional Requirements button at the top of the screen and select Add Functional Requirement.
+This will produce a pop-up window allow a mandatory title for the Functional Requirement to be specified and allow links to be created to any existing Functional Outputs.
 
-The Functional Requirements window displays the following, 
-* Title
-   * This field is mandatory and an FR cannot be added or edited if text is not inserted. 
-* Functional Output (FO)
-   * Linked FOs 
-      * List all the FOs, the Functional Requirement is linked to.
-   * Drop-down Panel   
-      * To link more FOs to the Functional Requirement.
-      * This panel only contains FOs that are already existing in the system.
-      * The FO in the list show the link between the selected FR and the FO on the Graph page
-      * Each linked FO has a corresponding **checked** box, unchecking the box will remove the link between the FR and the FO
+** Edit Functional Requirement 
+Clicking on an existing Functional Output will produce a pop-up window allow the title for the Functional Requirement to be modified, show existing links to Functional Outputs and allow further links to be created to any existing Functional Outputs.  It will also show any linked Project Organisational Objectives.
 
-### Edit Functional Outputs (FO)
-**Please Note** Functional Output is based on the [Uniclass 2015 Table EF](https://toolkit.thenbs.com/uniclass/ef/) specification. User is not able to add any new Functional Output and only has the ability to edit it. 
+** Delete Functional Requirement
+When first editing an existing Functional Requirement, if there are no links to it or from it then a Delete button is available to delete the Functional Requirement.
 
-In order to edit an FO, select **Functional Output** button, a new window pops up as shown in the image,
+#### Functional Outputs (FO)
+Functional Outputs may be added, edited, deleted or imported.
+**Add Functional Output**
+Click on the Functional Outputs button at the top of the screen and select Add Functional Output.
+This will produce a pop-up window allow a mandatory title to be selected from the Functional Outputs dictionary for the project.  The list will not include any alreay in use.  A new Functional Information Requirement may be added (a list of existing will be shown or a new one can be typed in).  Links to existing assets may also be created.
 
-![image](https://user-images.githubusercontent.com/31726985/161183463-26342680-bd5a-42f5-9a64-1c342919eb8a.png)
+** Edit Functional Output 
+Clicking on an existing functional output will produce a pop-up window showing the now fixed title of the Functional Output, a new Functional Information Requirement (FIR) may be added (a list of existing will be shown or a new one can be typed in). Existing FIRs may be removed.  Links to existing assets may also be created or removed.  Links from Functional Requirements are listed.
 
-The functional Output window displays the following, 
-* Title
-   * This is a drop-down field and user can only select an existing FO based on the specification.
-   * This field is mandatory and an FO cannot be edited if this is left empty 
-* Functional Information Requirement (FIR)
-   * New FIR Text Field
-      * A new FIR can be defined to link to the FO
-   * Linked FIRs
-      * This lists all the FIRs that are already linked to the FO
-      * The FIRs in the list display a **checked** box, unchecking the box will remove the corresponding FIR from the FO
-* Assets
-   * Linked Assets
-      * This displays list of Assets that are linked to the FO
-      * The Assets in the list show the link between an FO and Assets on the Graph page
-      * Each linked Asset has a corresponding **checked** box, unchecking the box will remove that link between the FO and the Asset
+** Delete Functional Outputs
+When first editing an existing Functional Output, if there are no links to it or from it or any FIRs then a Delete button is available to delete the Functional Ouput.
 
-### Edit Assets
-**Please Note** Assets is based on the [Uniclass 2015 Table SS](https://toolkit.thenbs.com/uniclass/ss/) specification. User is not able to add any new Asset and only has the ability to edit it. 
+** Import Functional Information Requirements
+Click on the Functional Outputs button at the top of the screen and select Import Functional Information Requirements.
+Select a file which contains a comma delimited list of Functional Requirements with associated Functional Information Requirements.  These will be imported into the project.  See Appendix 1 for details of the format of this file.
 
-In order to edit an Asset, select **Assets** button, a new window pops up as shown in the image,
+#### Assets 
+Assets may be added, edited, deleted or imported.
+**Add Asset**
+Click on the Assets button at the top of the screen and select Add Asset.
+This will produce a pop-up window allow a mandatory title to be selected from the Assets dictionary for the project.  The list will not include any alreay in use.  A new Asset Information Requirement may be added (a list of existing will be shown or a new one can be typed in).  
 
-![image](https://user-images.githubusercontent.com/31726985/161187284-517a73ba-b38a-40aa-8a3f-7baa50aeddc8.png)
+** Edit Asset 
+Clicking on an existing functional output will produce a pop-up window showing the now fixed title of the Functional Output, a new Asset Information Requirement (AIR) may be added (a list of existing will be shown or a new one can be typed in). Existing AIRs may be removed.    Links from Functional Outputs are listed.
 
-The Assets window displays the following,
-* Title
-   * This is a drop-down field and user can only select an existing Asset based on the specification.
-   * This field is mandatory and an Asset cannot be edited if this is left empty 
-* Asset Information Requirement (AIR)
-   * New AIR Text Field
-      * A new AIR can be defined for the selected Asset
-   * Linked AIR
-      * This displays list of AIRs that are linked to the Asset
-      * Each linked AIR has a corresponding **checked** box, unchecking the box will remove that AIR from the Asset List
+** Delete Asset
+When first editing an existing Asset, if there are no links to it or any AIRs then a Delete button is available to delete the Asset.
+
+** Import Assets
+Click on the Assets button at the top of the screen and select Import Asset Information Requirements.
+Select a file which contains a comma delimited list of Assets with associated Asset Information Requirements.  These will be imported into the project.  See Appendix 2 for details of the format of this file.
+
+## Links and mouse gestures in project graph 
+Links and entities are normally shown in gray with the Information Requirments hidden.
+* Hovering over an entity with the mouse will give an option to show or hide the Information Requirements for that entity if it has any (Functional Requirments do not have Information Requirements) 
+* Clicking on any entity permits it to be edited
+* Double clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Double clicking again will revert to gray.  Double clicking another blue entity may update the highlighted entities as new links may be apparent.
+* Dragging from one entity to another in the next column to the right will create a link between the two entities.
 
 ### Log Out
 Pressing the **Logout** button logs the user out of the system. The user is displayed the Login Screen again. 
+
+
+##Showcase Differences
+The showcase version is loaded from a static website and is totally independent of any other user.  It only supports one project at a time and the data for this is held in the browser itself.  The following are the main differences from the full version:
+1. No login/logout.
+2. Supports only one project at a time.
+3. Projects may be exported and imported allowing the user to manage several sets of project data (.los_cs extension).
+4. There are no permission restrictions, the user may use every function.
+5. There is no Projects dashboard, Organisational Objectives page or Super User dashboard.
+6. There is only one functional outputs dictionary and one assets dictionary.
+7. There are no other import export capabilities.
+8. The project export files are not compatible between the full and showcase versions.
+9. The Project Organisational Objectives mirror the Organsiational Objectives of the full version.
+
+## Appendix 1
+Format of imported Functional Information Requirements file.
+The file must be a 2 column csv file with no headings.
+The first column is must be the key of the Functional Output (this is the text before the hyphen in the title), the second column is the FIR for that functional Output.
+
+## Appendix 2
+Format of imported Asset Information Requirements file.
+The file must be a 2 column csv file with no headings.
+The first column is must be the key of the Asset (this is the text before the hyphen in the title), the second column is the AIR for that Asset.
