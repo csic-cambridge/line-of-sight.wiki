@@ -8,7 +8,7 @@ All users must log into Line of Sight using one of the login providers set up by
 Once logged in each user has a set of permissions to allow certain functions to be executed and others to be excluded.  There are two types of user: Non-super User and Super User.  A super user has all permissions and can access the whole system.  A non-super user has to have permissions granted to perform any function.  These permissions are set in the application by any super user.  
 If a user does not have permission to perform a function, generally the button for that function will be disabled.  
 
-The email address of the logged in user is showntop left of the page together with a '*' if they are a super user.
+The email address of the logged in user is shown top left of the page together with a '*' if they are a super user.
 
 For the rest of the manual it is assumed the user has access to all functions.
 
