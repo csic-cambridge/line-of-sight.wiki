@@ -81,7 +81,8 @@ The project graph view is divided into the following four sections,
 ## Functionality
 
 ### Edit Project Organisational Objectives
-In order to modify a Project Organisational Objective, click on the rectangle for it. A pop-up window opens up as shown below, 
+Please note that Project Organisational Objectives reflect the Organisational Objectives managed at the organisational level and so cannot be created at the project level by the user.
+In order to modify a Project Organisational Objective, click on the rectangle for it. A pop-up window opens up as shown below.  
 
 
 The Project Organisational Objective window displays the following, 
