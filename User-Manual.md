@@ -159,7 +159,7 @@ Select a file which contains a comma delimited list of Assets with associated As
 Links and entities are normally shown in grey with the Information Requirements hidden.
 * Hovering over an entity with the mouse will give an option to show or hide the Information Requirements for that entity if it has any (Functional Requirements do not have Information Requirements) 
 
-* Clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Clicking again will revert to grey.  Clicking another blue entity may update the highlighted entities as new links may be apparent.
+* Clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Clicking again will revert to grey.
 * Double-clicking on any entity permits it to be edited
 * Dragging from one entity to another in the next column to the right will create a link between the two entities.
 
