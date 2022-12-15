@@ -165,7 +165,7 @@ Links and entities are normally shown in gray with the Information Requirements 
 Pressing the **Logout** button logs the user out of the system. The user is displayed the Login Screen again. 
 
 
-##Showcase Differences
+## Showcase Differences
 The showcase version is loaded from a static website and is totally independent of any other user.  It only supports one project at a time and the data for this is held in the browser itself.  The following are the main differences from the full version:
 1. No login/logout.
 2. Supports only one project at a time.
