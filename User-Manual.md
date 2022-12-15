@@ -59,7 +59,7 @@ If an Organisational Objective is edited while it has no OIRs then a Delete butt
 ### Super User Dashboard
 The Super User Dashboard allows permissions and super user status to be modified for any user.  First, select a user.  If that user is a super user they already have all the permissions to perform any function in the application.  All that can be done is to remove their super user status.
 
-If the user is not a super user there are many options
+If the user is not a super user there are three options
 1. Make them a super user
 2. Grant or deny user based permissions
 3. Grant or deny project based permissions for that user.
@@ -158,8 +158,9 @@ Select a file which contains a comma delimited list of Assets with associated As
 ## Links and mouse gestures in project graph 
 Links and entities are normally shown in grey with the Information Requirements hidden.
 * Hovering over an entity with the mouse will give an option to show or hide the Information Requirements for that entity if it has any (Functional Requirements do not have Information Requirements) 
-* Clicking on any entity permits it to be edited
-* Double clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Double clicking again will revert to grey.  Double clicking another blue entity may update the highlighted entities as new links may be apparent.
+
+* Clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Double clicking again will revert to grey.  Double clicking another blue entity may update the highlighted entities as new links may be apparent.
+* Double-clicking on any entity permits it to be edited
 * Dragging from one entity to another in the next column to the right will create a link between the two entities.
 
 ### Log Out
