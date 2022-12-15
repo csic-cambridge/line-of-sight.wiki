@@ -156,10 +156,10 @@ Click on the Assets button at the top of the screen and select Import Asset Info
 Select a file which contains a comma delimited list of Assets with associated Asset Information Requirements.  These will be imported into the project.  See Appendix 2 for details of the format of this file.
 
 ## Links and mouse gestures in project graph 
-Links and entities are normally shown in gray with the Information Requirements hidden.
+Links and entities are normally shown in grey with the Information Requirements hidden.
 * Hovering over an entity with the mouse will give an option to show or hide the Information Requirements for that entity if it has any (Functional Requirements do not have Information Requirements) 
 * Clicking on any entity permits it to be edited
-* Double clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Double clicking again will revert to gray.  Double clicking another blue entity may update the highlighted entities as new links may be apparent.
+* Double clicking any entity will select all linked entities (cascaded) and highlight them (and their links) in blue. Double clicking again will revert to grey.  Double clicking another blue entity may update the highlighted entities as new links may be apparent.
 * Dragging from one entity to another in the next column to the right will create a link between the two entities.
 
 ### Log Out
